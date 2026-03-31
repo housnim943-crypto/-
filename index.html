@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="theme-color" content="#0a3d0a">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="description" content="مجموعة التراث العيساوي والفن الشعبي برئاسة مولاي حاتم العلوي الإدريسي - سلا، حي الرحمة. حفلات، أعراس، ومناسبات دينية. احجز الآن!">
+    <meta name="keywords" content="العيساوي, الفن الشعبي, مجموعة دقايقية, سلا, المغرب, حفلات, أعراس, مناسبات, تراث مغربي">
+    <meta property="og:title" content="مجموعة التراث العيساوي والفن الشعبي">
+    <meta property="og:description" content="فن أصيل وتراث مغربي عريق. احجز مجموعتنا لتألق حفلاتك ومناسباتك.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/hero-banner.png">
+    
+    <title>مجموعة التراث العيساوي والفن الشعبي | مولاي حاتم العلوي الإدريسي</title>
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="images/icon-192.png">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-ornament">✦</div>
+        <div class="loading-spinner"></div>
+        <div class="loading-text">جاري التحميل...</div>
+    </div>
+
+    <!-- ===== Navbar ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-brand">
+            <img src="images/president.jpg" alt="شعار المجموعة" class="navbar-logo">
+            <span class="navbar-title">مجموعة التراث العيساوي</span>
+        </div>
+        
+        <button class="hamburger" id="hamburgerBtn" aria-label="القائمة">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- ===== Mobile Menu ===== -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-links">
+            <a href="#home" data-nav>الرئيسية</a>
+            <a href="#about" data-nav>من نحن</a>
+            <a href="#services" data-nav>خدماتنا</a>
+            <a href="#gallery" data-nav>معرض الصور</a>
+            <a href="#contact" data-nav>تواصل معنا</a>
+        </div>
+        <div class="menu-ornament">✦</div>
+    </div>
+
+    <!-- ===== Hero Section ===== -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <img src="images/hero-banner.png" alt="خلفية المجموعة" loading="eager">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-zellige"></div>
+        
+        <div class="hero-content">
+            <div class="hero-ornament-top">✦</div>
+            <div class="hero-subtitle-top">فن أصيل · تراث مغربي عريق</div>
+            
+            <h1 class="hero-title">
+                مجموعة التراث العيساوي
+                <span class="highlight">والفن الشعبي</span>
+            </h1>
+            
+            <p class="hero-leader">
+                <i class="fas fa-star" style="font-size: 0.7rem; color: var(--gold-400);"></i>
+                برئاسة مولاي حاتم العلوي الإدريسي
+                <i class="fas fa-star" style="font-size: 0.7rem; color: var(--gold-400);"></i>
+            </p>
+            
+            <p class="hero-location">
+                <i class="fas fa-map-marker-alt"></i>
+                سلا، حي الرحمة – المغرب
+            </p>
+            
+            <div class="hero-buttons">
+                <a href="https://wa.me/212697104143?text=السلام عليكم، أريد الحجز من فضلكم" 
+                   class="btn btn-primary" target="_blank" rel="noopener" id="heroBookBtn">
+                    <i class="fas fa-calendar-check"></i>
+                    احجز الآن
+                </a>
+                <a href="https://wa.me/212697104143" class="btn btn-whatsapp" target="_blank" rel="noopener" id="heroWhatsappBtn">
+                    <i class="fab fa-whatsapp"></i>
+                    واتساب
+                </a>
+            </div>
+            
+            <div class="hero-ornament-bottom">❋</div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- ===== About Section ===== -->
+    <section class="section about-section" id="about">
+        <div class="section-header reveal">
+            <div class="section-ornament">✦</div>
+            <h2 class="section-title">من نحن</h2>
+            <div class="section-divider">
+                <span class="line"></span>
+                <span class="diamond"></span>
+                <span class="line"></span>
+            </div>
+        </div>
+        
+        <div class="about-content">
+            <div class="about-image-container reveal-scale">
+                <img src="images/president.jpg" alt="مولاي حاتم العلوي الإدريسي" class="about-image">
+            </div>
+            
+            <h3 class="about-name reveal">مولاي حاتم العلوي الإدريسي</h3>
+            <p class="about-role reveal">رئيس المجموعة</p>
+            
+            <p class="about-text reveal">
+                مجموعة التراث العيساوي والفن الشعبي هي مجموعة دقايقية مغربية أصيلة متخصصة 
+                في إحياء التراث العيساوي والفن الشعبي المغربي. نقدم أروع الحفلات والسهرات 
+                الفنية بطابع تقليدي أصيل يجمع بين عراقة الماضي وأناقة الحاضر. مقرنا في 
+                مدينة سلا، حي الرحمة، ونخدم جميع مدن المملكة المغربية في الأعراس والحفلات 
+                والمناسبات الدينية.
+            </p>
+            
+            <div class="about-stats reveal">
+                <div class="stat-card">
+                    <span class="stat-number" data-count="15">0</span>
+                    <span class="stat-label">سنة خبرة</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number" data-count="500">0</span>
+                    <span class="stat-label">حفل ناجح</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number" data-count="12">0</span>
+                    <span class="stat-label">فنان محترف</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Services Section ===== -->
+    <section class="section services-section" id="services">
+        <div class="services-zellige"></div>
+        
+        <div class="section-header reveal">
+            <div class="section-ornament">✦</div>
+            <h2 class="section-title">خدماتنا</h2>
+            <div class="section-divider">
+                <span class="line"></span>
+                <span class="diamond"></span>
+                <span class="line"></span>
+            </div>
+        </div>
+        
+        <div class="services-grid">
+            <!-- Service Card 1 -->
+            <div class="service-card reveal">
+                <div class="service-icon">
+                    <i class="fas fa-music"></i>
+                </div>
+                <h3 class="service-title">الحفلات</h3>
+                <p class="service-desc">
+                    نحيي أروع الحفلات بأنغام عيساوية أصيلة وفن شعبي مغربي يضفي جوًا 
+                    من البهجة والسرور على مناسباتكم.
+                </p>
+                <a href="https://wa.me/212697104143?text=السلام عليكم، أريد حجز حفلة" 
+                   class="btn btn-primary" target="_blank" rel="noopener">
+                    <i class="fas fa-calendar-check"></i>
+                    احجز حفلتك
+                </a>
+            </div>
+            
+            <!-- Service Card 2 -->
+            <div class="service-card reveal">
+                <div class="service-icon">
+                    <i class="fas fa-ring"></i>
+                </div>
+                <h3 class="service-title">الأعراس</h3>
+                <p class="service-desc">
+                    نجعل من عرسكم ليلة لا تُنسى بإحياء العادات والتقاليد المغربية الأصيلة 
+                    مع أجمل الأغاني والأهازيج.
+                </p>
+                <a href="https://wa.me/212697104143?text=السلام عليكم، أريد حجز للعرس" 
+                   class="btn btn-primary" target="_blank" rel="noopener">
+                    <i class="fas fa-calendar-check"></i>
+                    احجز عرسك
+                </a>
+            </div>
+            
+            <!-- Service Card 3 -->
+            <div class="service-card reveal">
+                <div class="service-icon">
+                    <i class="fas fa-mosque"></i>
+                </div>
+                <h3 class="service-title">المناسبات الدينية</h3>
+                <p class="service-desc">
+                    نقدم حفلات روحانية راقية في المناسبات الدينية كالمواسم والأعياد 
+                    بطابع عيساوي صوفي أصيل.
+                </p>
+                <a href="https://wa.me/212697104143?text=السلام عليكم، أريد حجز لمناسبة دينية" 
+                   class="btn btn-primary" target="_blank" rel="noopener">
+                    <i class="fas fa-calendar-check"></i>
+                    احجز الآن
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Gallery Section ===== -->
+    <section class="section gallery-section" id="gallery">
+        <div class="section-header reveal">
+            <div class="section-ornament">✦</div>
+            <h2 class="section-title">معرض الصور</h2>
+            <div class="section-divider">
+                <span class="line"></span>
+                <span class="diamond"></span>
+                <span class="line"></span>
+            </div>
+        </div>
+        
+        <div class="gallery-grid">
+            <div class="gallery-item reveal-scale" data-index="0">
+                <img src="images/gallery-group.png" alt="صورة جماعية للمجموعة" loading="lazy">
+                <div class="gallery-item-overlay">
+                    <i class="fas fa-expand"></i>
+                </div>
+            </div>
+            <div class="gallery-item reveal-scale" data-index="1">
+                <img src="images/gallery-wedding.png" alt="إحياء حفل عرس" loading="lazy">
+                <div class="gallery-item-overlay">
+                    <i class="fas fa-expand"></i>
+                </div>
+            </div>
+            <div class="gallery-item reveal-scale" data-index="2">
+                <img src="images/gallery-religious.png" alt="مناسبة دينية" loading="lazy">
+                <div class="gallery-item-overlay">
+                    <i class="fas fa-expand"></i>
+                </div>
+            </div>
+            <div class="gallery-item reveal-scale" data-index="3">
+                <img src="images/gallery-party.png" alt="حفلة فنية" loading="lazy">
+                <div class="gallery-item-overlay">
+                    <i class="fas fa-expand"></i>
+                </div>
+            </div>
+            <div class="gallery-item reveal-scale" data-index="4">
+                <img src="images/gallery-performance.png" alt="عرض موسيقي" loading="lazy">
+                <div class="gallery-item-overlay">
+                    <i class="fas fa-expand"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Contact Section ===== -->
+    <section class="section contact-section" id="contact">
+        <div class="contact-zellige"></div>
+        
+        <div class="section-header reveal">
+            <div class="section-ornament" style="color: var(--gold-300);">✦</div>
+            <h2 class="section-title">تواصل معنا</h2>
+            <div class="section-divider">
+                <span class="line" style="background: linear-gradient(90deg, var(--gold-300), transparent);"></span>
+                <span class="diamond" style="background: var(--gold-300);"></span>
+                <span class="line" style="background: linear-gradient(-90deg, var(--gold-300), transparent);"></span>
+            </div>
+        </div>
+        
+        <div class="contact-content">
+            <p class="contact-intro reveal">
+                لا تتردد في التواصل معنا لحجز مجموعتنا أو للاستفسار عن خدماتنا.<br>
+                نحن هنا لجعل مناسبتك لا تُنسى!
+            </p>
+            
+            <div class="contact-buttons reveal">
+                <a href="https://wa.me/212697104143?text=السلام عليكم، أريد الاستفسار" 
+                   class="btn btn-whatsapp" target="_blank" rel="noopener" id="contactWhatsappBtn">
+                    <i class="fab fa-whatsapp"></i>
+                    تواصل عبر واتساب
+                </a>
+                <a href="tel:+212697104143" class="btn btn-call" id="contactCallBtn">
+                    <i class="fas fa-phone-alt"></i>
+                    اتصل الآن
+                </a>
+                <a href="https://wa.me/212697104143?text=السلام عليكم، أريد الحجز من فضلكم" 
+                   class="btn btn-primary" target="_blank" rel="noopener" id="contactBookBtn">
+                    <i class="fas fa-calendar-check"></i>
+                    احجز الآن
+                </a>
+            </div>
+            
+            <div class="contact-info reveal">
+                <div class="contact-info-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <a href="tel:+212697104143" dir="ltr">+212 697 104 143</a>
+                </div>
+                <div class="contact-info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>سلا، حي الرحمة – المغرب</span>
+                </div>
+            </div>
+            
+            <div class="social-links reveal">
+                <a href="https://www.tiktok.com/@alamihatim1?_r=1&_t=ZS-956oplY9998" 
+                   target="_blank" rel="noopener" class="social-link tiktok" aria-label="TikTok" id="tiktokLink">
+                    <i class="fab fa-tiktok"></i>
+                </a>
+                <a href="https://wa.me/212697104143" target="_blank" rel="noopener" 
+                   class="social-link whatsapp" aria-label="WhatsApp" id="socialWhatsapp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="tel:+212697104143" class="social-link phone" aria-label="Phone" id="socialPhone">
+                    <i class="fas fa-phone-alt"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer">
+        <div class="footer-logo">✦ مجموعة التراث العيساوي ✦</div>
+        <p class="footer-text">فن أصيل وتراث مغربي عريق</p>
+        <div class="footer-divider"></div>
+        <p class="footer-copyright">
+            © 2024 جميع الحقوق محفوظة – مجموعة التراث العيساوي والفن الشعبي
+        </p>
+    </footer>
+
+    <!-- ===== Floating Buttons ===== -->
+    <div class="floating-buttons">
+        <a href="https://wa.me/212697104143" target="_blank" rel="noopener" 
+           class="float-btn float-btn-whatsapp" aria-label="WhatsApp" id="floatWhatsapp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:+212697104143" class="float-btn float-btn-call" aria-label="اتصل" id="floatCall">
+            <i class="fas fa-phone-alt"></i>
+        </a>
+    </div>
+
+    <!-- ===== CTA Banner ===== -->
+    <div class="cta-banner" id="ctaBanner">
+        <span class="cta-banner-text">✦ احجز مجموعتنا الآن</span>
+        <a href="https://wa.me/212697104143?text=السلام عليكم، أريد الحجز من فضلكم" 
+           target="_blank" rel="noopener" class="btn" id="ctaBookBtn">
+            احجز الآن
+        </a>
+    </div>
+
+    <!-- ===== Music Toggle ===== -->
+    <button class="music-toggle" id="musicToggle" aria-label="تشغيل/إيقاف الموسيقى">
+        <div class="music-bars">
+            <span style="height: 4px;"></span>
+            <span style="height: 4px;"></span>
+            <span style="height: 4px;"></span>
+            <span style="height: 4px;"></span>
+        </div>
+    </button>
+
+    <!-- ===== Lightbox ===== -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose" aria-label="إغلاق">
+            <i class="fas fa-times"></i>
+        </button>
+        <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="السابق">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="التالي">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <img src="" alt="صورة مكبرة" id="lightboxImg">
+    </div>
+
+    <!-- ===== PWA Install Prompt ===== -->
+    <div class="pwa-install" id="pwaInstall">
+        <button class="pwa-install-close" id="pwaInstallClose" aria-label="إغلاق">
+            <i class="fas fa-times"></i>
+        </button>
+        <div class="pwa-install-content">
+            <div class="pwa-install-icon">
+                <i class="fas fa-download"></i>
+            </div>
+            <div class="pwa-install-text">
+                <h4>تثبيت التطبيق</h4>
+                <p>أضف الموقع لشاشتك الرئيسية لتجربة أسرع</p>
+            </div>
+        </div>
+        <div class="pwa-install-actions">
+            <button class="btn btn-primary" id="pwaInstallBtn">تثبيت</button>
+            <button class="btn btn-outline" id="pwaInstallLater">لاحقاً</button>
+        </div>
+    </div>
+
+    <!-- Audio element for background music -->
+    <audio id="bgMusic" loop preload="none">
+        <!-- A placeholder - user can add their own audio file -->
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
